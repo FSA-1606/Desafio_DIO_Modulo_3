@@ -67,9 +67,9 @@ LEFT JOIN employee m ON e.Super_ssn = m.Ssn;
 # Considerações Finais
 
 - Todas as transformações foram realizadas no Power BI utilizando Power Query.
-- O modelo está preparado para futura conversão em modelo estrela.
 - O projeto demonstra domínio em integração de dados, limpeza e modelagem para BI.
 
 ---
 
 # Desafio_DIO_Modulo_3
+Elaborado por: Fernando Andrade
